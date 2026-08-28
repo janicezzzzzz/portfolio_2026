@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Foodsteps — Case Study</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+
+        :root {
+            --bg: #f7f7f4;
+            --text: #151515;
+            --muted: #6f6f6a;
+            --border: #deded8;
+            --accent: #3157d5;
+            --accent-light: #e9edff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: "DM Sans", sans-serif;
+            line-height: 1.6;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+
+        /* =========================
+           MAIN
+        ========================= */
+
+        .case-hero {
+            width: min(1120px, calc(100% - 40px));
+            margin: auto;
+
+            padding: 50px 0 100px;
+        }
+
+
+        /* =========================
+           BACK LINK
+        ========================= */
+
+        .back-link {
+            display: inline-block;
+
+            color: var(--muted);
+
+            font-size: 14px;
+            font-weight: 600;
+
+            margin-bottom: 100px;
+
+            transition: 0.2s ease;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+
+        /* =========================
+           CATEGORY
+        ========================= */
+
+        .case-category {
+            display: inline-block;
+
+            padding: 7px 12px;
+
+            border-radius: 100px;
+
+            background: var(--accent-light);
+            color: var(--accent);
+
+            font-size: 10px;
+            font-weight: 700;
+
+            letter-spacing: 1.5px;
+
+            margin-bottom: 20px;
+        }
+
+
+        /* =========================
+           HERO TITLE
+        ========================= */
+
+        .case-hero > h1 {
+            font-family: "Manrope", sans-serif;
+
+            font-size: clamp(65px, 11vw, 140px);
+
+            line-height: 0.9;
+
+            letter-spacing: -6px;
+
+            margin-bottom: 35px;
+        }
+
+
+        /* =========================
+           SUBTITLE
+        ========================= */
+
+        .case-subtitle {
+            max-width: 720px;
+
+            color: var(--muted);
+
+            font-size: clamp(20px, 2.5vw, 29px);
+
+            line-height: 1.35;
+
+            margin-bottom: 100px;
+        }
+
+
+        /* =========================
+           CASE STUDY CONTENT
+        ========================= */
+
+        .case-meta {
+            border-top: 1px solid var(--border);
+        }
+
+
+        .case-meta-item {
+            padding: 65px 0;
+
+            border-bottom: 1px solid var(--border);
+        }
+
+
+        /* =========================
+           SECTION TITLE
+        ========================= */
+
+        .case-meta-item h2 {
+            font-family: "Manrope", sans-serif;
+
+            font-size: clamp(36px, 5vw, 60px);
+
+            line-height: 1;
+
+            letter-spacing: -2.5px;
+
+            margin-bottom: 30px;
+        }
+
+
+        /* =========================
+           BODY TEXT
+        ========================= */
+
+        .case-meta-item p {
+            max-width: 800px;
+
+            color: var(--muted);
+
+            font-size: 17px;
+
+            line-height: 1.8;
+        }
+
+
+        /* =========================
+           OUTCOME IMAGE
+        ========================= */
+
+        .outcome-image {
+            width: 380px;
+            max-width: 100%;
+
+            margin-top: 45px;
+
+            border-radius: 22px;
+
+            overflow: hidden;
+
+            border: 1px solid var(--border);
+
+            background: #eeeeea;
+        }
+
+        .outcome-image img {
+            display: block;
+
+            width: 100%;
+            height: auto;
+        }
+
+
+        /* =========================
+           YEAR
+        ========================= */
+
+        .case-meta-item.year {
+            display: flex;
+
+            align-items: center;
+
+            gap: 15px;
+
+            padding: 25px 0;
+        }
+
+
+        .case-meta-item.year span {
+            font-size: 11px;
+
+            font-weight: 700;
+
+            letter-spacing: 1.3px;
+
+            color: var(--muted);
+        }
+
+
+        .case-meta-item.year strong {
+            font-size: 13px;
+
+            font-weight: 500;
+
+            color: var(--text);
+        }
+
+
+        /* =========================
+           MOBILE
+        ========================= */
+
+        @media (max-width: 600px) {
+
+            .case-hero {
+                width: calc(100% - 28px);
+
+                padding: 30px 0 70px;
+            }
+
+
+            .back-link {
+                margin-bottom: 60px;
+            }
+
+
+            .case-category {
+                font-size: 9px;
+            }
+
+
+            .case-hero > h1 {
+                font-size: clamp(60px, 20vw, 100px);
+
+                letter-spacing: -4px;
+
+                margin-bottom: 25px;
+            }
+
+
+            .case-subtitle {
+                font-size: 19px;
+
+                margin-bottom: 65px;
+            }
+
+
+            .case-meta-item {
+                padding: 45px 0;
+            }
+
+
+            .case-meta-item h2 {
+                font-size: 38px;
+
+                letter-spacing: -1.5px;
+
+                margin-bottom: 22px;
+            }
+
+
+            .case-meta-item p {
+                font-size: 14px;
+
+                line-height: 1.75;
+            }
+
+
+            .outcome-image {
+                margin-top: 30px;
+
+                border-radius: 15px;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <header class="case-hero">
+
+        <!-- BACK -->
+
+        <a href="index.html" class="back-link">
+            ← Back to portfolio
+        </a>
+
+
+        <!-- CATEGORY -->
+
+        <div class="case-category">
+            PRODUCT · USER RESEARCH
+        </div>
+
+
+        <!-- PROJECT TITLE -->
+
+        <h1>
+            Foodsteps
+        </h1>
+
+
+        <!-- PROJECT DESCRIPTION -->
+
+        <p class="case-subtitle">
+            Culinary planning with friends and family and finding
+            the most efficient routes made easier in an app.
+        </p>
+
+
+        <!-- CASE STUDY -->
+
+        <div class="case-meta">
+
+
+            <!-- PROBLEM -->
+
+            <section class="case-meta-item">
+
+                <h2>
+                    The Problem
+                </h2>
+
+                <p>
+                    We tend to do culinary and cafe hopping with people
+                    that we enjoy being with, but sometimes matching the
+                    schedules and availability, deciding where to eat,
+                    and figuring out how to get to each place are not easy.
+
+                    <br><br>
+
+                    That is why Foodsteps was created — to help plan
+                    the most fitting culinary trips for you and your
+                    friends or family.
+                </p>
+
+            </section>
+
+
+            <!-- PROCESS -->
+
+            <section class="case-meta-item">
+
+                <h2>
+                    The Process
+                </h2>
+
+                <p>
+                    The product development started with user research.
+                    After that, I made the product requirements containing
+                    the information architecture and MVPs to complete
+                    within a one-month timeline.
+
+                    <br><br>
+
+                    After that, we conducted usability testing and
+                    iterated our solutions multiple times by considering
+                    the feedback we received.
+
+                    <br><br>
+
+                    Through multiple ideation sessions, I translated
+                    the feedback into more specific product requirements
+                    and MVPs using user stories and user flows.
+                </p>
+
+            </section>
+
+
+            <!-- OUTCOME -->
+
+            <section class="case-meta-item">
+
+                <h2>
+                    The Outcome
+                    <div class="outcome-image">
+
+                    <img
+                        src="assets/foodsteps.jpeg"
+                        alt="Foodsteps application"
+                    >
+
+                </div>
+                </h2>
+                
+                <p>
+                    After the process, our team successfully developed
+                    and presented a working iOS application that
+                    received positive excitement and interest from
+                    Gen Z users.
+                </p>
+
+
+            </section>
+
+
+            <!-- YEAR -->
+
+            <div class="case-meta-item year">
+
+                <span>
+                    YEAR
+                </span>
+
+                <strong>
+                    2026
+                </strong>
+
+            </div>
+
+
+        </div>
+
+    </header>
+
+</body>
+</html>
