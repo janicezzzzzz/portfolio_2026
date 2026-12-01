@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Uhug! — Case Study</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+
+        :root {
+            --bg: #f7f7f4;
+            --text: #151515;
+            --muted: #6f6f6a;
+            --border: #deded8;
+            --accent: #3157d5;
+            --accent-light: #e9edff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: "DM Sans", sans-serif;
+            line-height: 1.6;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* =========================
+           MAIN
+        ========================= */
+
+        .case-hero {
+            width: min(1120px, calc(100% - 40px));
+            margin: auto;
+
+            padding: 50px 0 100px;
+        }
+
+        /* =========================
+           BACK LINK
+        ========================= */
+
+        .back-link {
+            display: inline-block;
+
+            color: var(--muted);
+
+            font-size: 14px;
+            font-weight: 600;
+
+            margin-bottom: 100px;
+
+            transition: 0.2s ease;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        /* =========================
+           CATEGORY
+        ========================= */
+
+        .case-category {
+            display: inline-block;
+
+            padding: 7px 12px;
+
+            border-radius: 100px;
+
+            background: var(--accent-light);
+            color: var(--accent);
+
+            font-size: 10px;
+            font-weight: 700;
+
+            letter-spacing: 1.5px;
+
+            margin-bottom: 20px;
+        }
+
+        /* =========================
+           HERO TITLE
+        ========================= */
+
+        .case-hero > h1 {
+            font-family: "Manrope", sans-serif;
+
+            font-size: clamp(65px, 11vw, 140px);
+
+            line-height: 0.9;
+
+            letter-spacing: -6px;
+
+            margin-bottom: 35px;
+        }
+
+        /* =========================
+           SUBTITLE
+        ========================= */
+
+        .case-subtitle {
+            max-width: 720px;
+
+            color: var(--muted);
+
+            font-size: clamp(20px, 2.5vw, 29px);
+
+            line-height: 1.35;
+
+            margin-bottom: 100px;
+        }
+
+        /* =========================
+           CASE STUDY CONTENT
+        ========================= */
+
+        .case-meta {
+            border-top: 1px solid var(--border);
+        }
+
+        .case-meta-item {
+            padding: 65px 0;
+
+            border-bottom: 1px solid var(--border);
+        }
+
+        /* =========================
+           SECTION TITLE
+        ========================= */
+
+        .case-meta-item h2 {
+            font-family: "Manrope", sans-serif;
+
+            font-size: clamp(36px, 5vw, 60px);
+
+            line-height: 1;
+
+            letter-spacing: -2.5px;
+
+            margin-bottom: 30px;
+        }
+
+        /* =========================
+           BODY TEXT
+        ========================= */
+
+        .case-meta-item p {
+            max-width: 800px;
+
+            color: var(--muted);
+
+            font-size: 17px;
+
+            line-height: 1.8;
+        }
+
+        /* =========================
+           YEAR
+        ========================= */
+
+        .case-meta-item.year {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+
+            padding: 25px 0;
+        }
+
+        .case-meta-item.year span {
+            font-size: 11px;
+
+            font-weight: 700;
+
+            letter-spacing: 1.3px;
+
+            color: var(--muted);
+        }
+
+        .case-meta-item.year strong {
+            font-size: 13px;
+
+            font-weight: 500;
+
+            color: var(--text);
+        }
+
+        /* =========================
+           MOBILE
+        ========================= */
+
+        @media (max-width: 600px) {
+
+            .case-hero {
+                width: calc(100% - 28px);
+
+                padding: 30px 0 70px;
+            }
+
+            .back-link {
+                margin-bottom: 60px;
+            }
+
+            .case-category {
+                font-size: 9px;
+            }
+
+            .case-hero > h1 {
+                font-size: clamp(60px, 20vw, 100px);
+
+                letter-spacing: -4px;
+
+                margin-bottom: 25px;
+            }
+
+            .case-subtitle {
+                font-size: 19px;
+
+                margin-bottom: 65px;
+            }
+
+            .case-meta-item {
+                padding: 45px 0;
+            }
+
+            .case-meta-item h2 {
+                font-size: 38px;
+
+                letter-spacing: -1.5px;
+
+                margin-bottom: 22px;
+            }
+
+            .case-meta-item p {
+                font-size: 14px;
+
+                line-height: 1.75;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <header class="case-hero">
+
+        <!-- BACK -->
+
+        <a href="index.html" class="back-link">
+            ← Back to portfolio
+        </a>
+
+
+        <!-- CATEGORY -->
+
+        <div class="case-category">
+           HEALTHCARE
+        </div>
+
+
+        <!-- PROJECT TITLE -->
+
+        <h1>
+            Forus
+        </h1>
+
+
+        <!-- PROJECT DESCRIPTION -->
+
+        <p class="case-subtitle">
+            an app to help dementia caregivers by easing their worries about elders getting lost by wandering at night or day
+        </p>
+
+
+        <!-- CASE STUDY -->
+
+        <div class="case-meta">
+
+
+            <!-- PROBLEM -->
+
+            <section class="case-meta-item">
+
+                <h2>
+                    The Problem
+                </h2>
+
+                <p>
+                    According to research 60% of dementia caregivers experience depression.
+
+                    <br><br>
+
+                    Forus was created, to help caregivers to see:
+                    <br>
+                    1. See the dementia patient location
+
+                    <br>
+                    2. Send and receive lost notifications
+
+                </p>
+
+            </section>
+
+
+            <!-- PROCESS -->
+
+            <section class="case-meta-item">
+
+                <h2>
+                    The Process
+                </h2>
+
+                <p>
+                    This product was made based on my empathy and my desire to learn to write a clear Product Requirement Document
+
+                    <br><br>
+
+                    Given only 2 weeks, most research was done by desk researching from papers and journals. But, thankfully
+                    the data was clear enough to prove that the problem is real.
+
+                    <br><br>
+
+                    The PRD that I created contains:
+                    <br>
+                    1. Background problems
+                    <br>
+                    2. ⁠Success Metrics
+                    <br>
+                    3. ⁠Timeline
+                    <br>
+                    4. ⁠Scope
+                    <br>
+                    5. ⁠Competitive Analysis
+                    <br>
+                    6. ⁠User story
+                    <br>
+                    7. ⁠Feature List and Importance (MVP)
+                    <br>
+                    8. ⁠Product requirement
+                    <br>
+                    9. Acceptance Criteria
+                </p>
+
+            </section>
+
+
+            <!-- OUTCOME -->
+
+            <section class="case-meta-item">
+
+                <h2>
+                    The Outcome
+                </h2>
+
+                <p>
+                    After the process, I also created a medium fidelity to help visualize the features of the app
+                    <br><br>
+
+                </p>
+
+            </section>
+
+
+            <!-- YEAR -->
+
+            <div class="case-meta-item year">
+
+                <span>
+                    YEAR
+                </span>
+
+                <strong>
+                    2026
+                </strong>
+
+            </div>
+
+
+        </div>
+
+    </header>
+
+</body>
+</html>
